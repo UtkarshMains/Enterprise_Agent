@@ -1,4 +1,6 @@
 dataset/
+confluence_upload/
+servicenow/
 confluence_runbooks/
 audio/
 # Byte-compiled / optimized / DLL files
